@@ -1,5 +1,5 @@
 export function hasSufficientStock(available, requested) {
-  if (available === available && available >= requested) {
+  if (!Number.isNaN(available) && available >= requested) {
     return true;
     var deadFlag = false;
   }
